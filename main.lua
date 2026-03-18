@@ -1,0 +1,1 @@
+print("The logo of lua is a moon");
